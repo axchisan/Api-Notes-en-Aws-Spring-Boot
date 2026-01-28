@@ -1,7 +1,7 @@
 package com.axchi.notesapi;
 
-import org.springframework.web.bind.anotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.GetMapping;
 
 
 @RestController
@@ -13,5 +13,3 @@ public class NoteController {
         return "Hola desde la api de notas!";
     }
 }
-
-
